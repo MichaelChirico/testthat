@@ -8,6 +8,15 @@
 - [`expect_setequal()`](https://testthat.r-lib.org/dev/reference/expect_setequal.md)
   uses better wording in the results ([@mcol](https://github.com/mcol),
   [\#2310](https://github.com/r-lib/testthat/issues/2310)).
+- [`expect_shape()`](https://testthat.r-lib.org/dev/reference/expect_length.md)
+  evaluates `object` only once
+  ([@michaelchirico](https://github.com/michaelchirico),
+  [\#2345](https://github.com/r-lib/testthat/issues/2345)).
+- [`SlowReporter()`](https://testthat.r-lib.org/dev/reference/SlowReporter.md)
+  outputs the correct number of additional slow tests after the slowest
+  10 when there are more than 10 slow tests overall
+  ([@mcol](https://github.com/mcol),
+  [\#2370](https://github.com/r-lib/testthat/issues/2370)).
 
 ## testthat 3.3.2
 
